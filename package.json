@@ -1,0 +1,19 @@
+{
+  "name": "bot-playwright-deepseek",
+  "version": "1.0.0",
+  "description": "Assistente de Gmail com Playwright + DeepSeek + dashboard local",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.1.0",
+    "openai": "^6.31.0",
+    "playwright": "^1.58.2"
+  }
+}
